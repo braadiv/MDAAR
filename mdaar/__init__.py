@@ -45,11 +45,13 @@ from mdaar.gateway import (
     DEFAULT_OPENAI_MODEL,
     FREE_GEMINI_FALLBACK_CHAIN,
     DualModelManager,
+    FreeLMGateway,
     FreeRouterServer,
     ModelGateway,
     diagnose_colab_secrets,
     ensure_local_llm_dependencies,
     launch_cloudflared_tunnel,
+    load_shared_workspace_env,
     resolve_setting,
 )
 from mdaar.orchestrator import MDAARPipeline, build_authenticated_git_url
@@ -73,6 +75,7 @@ __all__ = [
     "DocumentationChatEngine",
     "DualModelManager",
     "FileFactCard",
+    "FreeLMGateway",
     "FreeRouterServer",
     "GitMetadata",
     "GovernanceAgent",
@@ -102,5 +105,6 @@ __all__ = [
     "launch_free_router_ui",
     "launch_models_config_ui",
     "launch_repo_config_ui",
+    "load_shared_workspace_env",
     "resolve_setting",
 ]
